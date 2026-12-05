@@ -10,7 +10,6 @@ import {
   ExternalLink,
   Globe2,
   Layers3,
-  Mail,
   MapPin,
   Menu,
   Radio,
@@ -18,6 +17,7 @@ import {
   X,
 } from 'lucide-react'
 import screenistaThumbnail from './assets/screenista-thumbnail.jpg'
+import screenistaTvThumbnail from './assets/screenista-tv-thumbnail.jpg'
 import rankevalThumbnail from './assets/rankeval-thumbnail.jpg'
 import './App.css'
 
@@ -25,7 +25,7 @@ const skills = [
   {
     title: 'Frontend',
     icon: Code2,
-    items: ['React.js', 'React Native', 'TypeScript'],
+    items: ['React.js', 'React Native', 'JavaScript', 'TypeScript', 'Next.js'],
   },
   {
     title: 'Backend',
@@ -63,11 +63,13 @@ const projects = [
   },
   {
     number: '03',
-    category: 'SOCIAL APP',
-    title: 'DogSocial',
+    category: 'ANDROID TV APP',
+    title: 'Screenista Plus TV',
     description:
-      'A social app project. Add a short description and project link when available.',
-    stack: ['Project details coming soon'],
+      'An Android TV application published on Google Play as part of the Screenista product suite.',
+    stack: ['Android TV', 'Google Play'],
+    image: screenistaTvThumbnail,
+    demo: 'https://play.google.com/store/apps/details?id=com.screenistaplustv',
   },
 ]
 
@@ -80,8 +82,10 @@ const applications = [
 
 const navigation = [
   ['About', '#about'],
-  ['Work', '#work'],
+  ['Skills', '#skills'],
+  ['Experience', '#work'],
   ['Projects', '#projects'],
+  ['Apps', '#apps'],
   ['Contact', '#contact'],
 ]
 
@@ -120,7 +124,7 @@ function App() {
     <div className="site-shell">
       <header className="site-header">
         <a className="wordmark" href="#home" aria-label="Vineet Agrawal, home" onClick={closeMenu}>
-          <span className="wordmark-mark">v.</span>
+          <span className="wordmark-mark">VA</span>
           <span>vineet<span className="wordmark-muted">.dev</span></span>
         </a>
         <button
@@ -128,11 +132,12 @@ function App() {
           type="button"
           aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
           aria-expanded={menuOpen}
+          aria-controls="primary-navigation"
           onClick={() => setMenuOpen(!menuOpen)}
         >
           {menuOpen ? <X size={20} /> : <Menu size={20} />}
         </button>
-        <nav className={`main-nav${menuOpen ? ' nav-open' : ''}`} aria-label="Main navigation">
+        <nav id="primary-navigation" className={`main-nav${menuOpen ? ' nav-open' : ''}`} aria-label="Main navigation">
           {navigation.map(([label, href]) => (
             <a key={href} href={href} onClick={closeMenu}>{label}</a>
           ))}
@@ -147,24 +152,27 @@ function App() {
           <div className="hero-copy">
             <div className="availability">
               <span className="availability-dot" />
-              <span>Building digital experiences at Hackerkernel</span>
+              <span>MERN STACK · REACT NATIVE · 3.5+ YEARS</span>
             </div>
             <h1>
               Hey, I&apos;m <span className="gradient-text">Vineet</span>
               <br />
-              I build things for <span className="hero-highlight">the web.</span>
+              I build for <span className="hero-highlight">web &amp; mobile.</span>
             </h1>
-           
+            <p className="hero-role">MERN Stack Developer <span>·</span> React Native Developer</p>
             <p className="hero-description">
               I&apos;m a developer with 3 years and 9 months of experience crafting thoughtful,
               reliable web and mobile applications — from first idea to launch.
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#projects">
-                Explore my work <ArrowRight size={17} />
+                View projects <ArrowRight size={17} />
               </a>
               <a className="button button-secondary" href="/vineet-agrawal-resume.txt" download>
                 <ArrowDown size={16} /> Download resume
+              </a>
+              <a className="button button-tertiary" href="#contact">
+                Contact me <ArrowUpRight size={16} />
               </a>
             </div>
             <div className="hero-socials" aria-label="Social profiles">
@@ -179,7 +187,7 @@ function App() {
             </div>
           </div>
 
-          <div className="hero-visual" aria-label="Developer profile card">
+          <div className="hero-visual" aria-hidden="true">
             <div className="visual-glow" />
             <div className="orbit orbit-one" />
             <div className="orbit orbit-two" />
@@ -189,7 +197,7 @@ function App() {
                 <span>vineet.agrawal</span>
                 <span className="profile-status"><span /> building</span>
               </div>
-              <div className="profile-avatar">
+              <div className="profile-avatar" aria-hidden="true">
                 <span>VA</span>
                 <div className="avatar-orbit avatar-orbit-a" />
                 <div className="avatar-orbit avatar-orbit-b" />
@@ -202,7 +210,7 @@ function App() {
                 <span className="profile-rule" />
                 <div className="profile-meta">
                   <span><BriefcaseBusiness size={14} /> Hackerkernel</span>
-                  <span><Check size={14} /> 3+ years building</span>
+                  <span><Check size={14} /> 3.5+ years building</span>
                 </div>
               </div>
               <div className="floating-code"><span>const</span> ideas = <b>&quot;shipped&quot;</b></div>
@@ -215,12 +223,15 @@ function App() {
         </section>
 
         <section className="intro-strip" id="about">
-          <div className="intro-label"><span className="eyebrow">A LITTLE ABOUT ME</span></div>
+          <div className="intro-label">
+            <span className="eyebrow">A LITTLE ABOUT ME</span>
+            <h2>Thoughtful software, built across the stack.</h2>
+          </div>
           <p>
-            I turn complex problems into <span>simple, useful products</span> — building across
-            the stack with an eye for the details people feel, even when they don&apos;t see them.
+            I build web and mobile applications with React, React Native, Node.js, and modern
+            data technologies — turning complex problems into <span>simple, useful products.</span>
           </p>
-          <a className="text-link" href="#contact">More about me <ArrowDownRight size={16} /></a>
+          <a className="text-link" href="#work">View experience <ArrowDownRight size={16} /></a>
         </section>
 
         <section className="section skills-section" id="skills">
@@ -260,7 +271,15 @@ function App() {
             {projects.map((project) => (
               <article className="project-card" key={project.number}>
                 <div className="project-art">
-                  {project.image && <img className="project-thumbnail" src={project.image} alt={`${project.title} app screenshot`} />}
+                  {project.image && (
+                    <img
+                      className="project-thumbnail"
+                      src={project.image}
+                      alt={`${project.title} app screenshot`}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  )}
                   <span className="project-number">{project.number}</span>
                   {(project.demo || project.app) && (
                     <a className="project-arrow" href={project.demo || project.app} target="_blank" rel="noreferrer" aria-label={`Open ${project.title}`}>
@@ -283,7 +302,6 @@ function App() {
               </article>
             ))}
           </div>
-          <p className="placeholder-note">DogSocial link and project details can be added when available.</p>
         </section>
 
         <section className="section experience-section" id="work">
@@ -304,13 +322,6 @@ function App() {
               <p>Building full-stack web and mobile products, contributing across frontend, backend, and the systems that bring them together.</p>
               <div className="timeline-tags"><span>Full-stack development</span><span>Mobile apps</span><span>Product delivery</span></div>
             </article>
-            <article className="timeline-item timeline-education">
-              <span className="timeline-dot"><Code2 size={15} /></span>
-              <div className="timeline-date">ALWAYS IN PROGRESS</div>
-              <h3>Learning by building</h3>
-              <div className="timeline-company">Side projects <span>·</span> Open source <span>·</span> New ideas</div>
-              <p>Exploring new tools and sharpening my craft through hands-on projects and experimentation.</p>
-            </article>
           </div>
         </section>
 
@@ -327,10 +338,27 @@ function App() {
             {applications.map(({ name, type, icon: Icon, url }, index) => (
               <a className="app-card" href={url} target="_blank" rel="noreferrer" key={url}>
                 <span className={`app-icon app-icon-${index + 1}`}><Icon size={20} /></span>
-                <span className="app-copy"><strong>{name}</strong>                <small>{type} <span>·</span> Demo link</small></span>
+                <span className="app-copy">
+                  <strong>{name}</strong>
+                  <small>{type} <span>·</span> {type === 'Web app' ? 'Visit website' : 'Google Play Store'}</small>
+                </span>
                 <ExternalLink size={16} className="app-link-icon" />
               </a>
             ))}
+          </div>
+        </section>
+
+        <section className="github-section" id="github">
+          <div className="github-card">
+            <span className="github-mark"><GitHubIcon size={22} /></span>
+            <div>
+              <span className="eyebrow">GITHUB</span>
+              <h2>Explore my code.</h2>
+              <p>Browse my public repositories and projects on GitHub.</p>
+            </div>
+            <a className="button button-secondary" href="https://github.com/Vineet745" target="_blank" rel="noreferrer">
+              Visit GitHub <ArrowUpRight size={16} />
+            </a>
           </div>
         </section>
 
@@ -339,23 +367,21 @@ function App() {
           <div className="contact-content">
             <span className="eyebrow">HAVE A GOOD ONE IN MIND?</span>
             <h2>Let&apos;s make<br /><span className="gradient-text">it happen.</span></h2>
-            <p>Have a product idea, a role, or just want to talk about what&apos;s next? My inbox is open.</p>
-            <a className="button button-primary contact-button" href="mailto:vineet@example.com">
-              Say hello <ArrowUpRight size={17} />
+            <p>Have a product idea, a role, or just want to talk about what&apos;s next? Reach out on LinkedIn.</p>
+            <a className="button button-primary contact-button" href="https://www.linkedin.com/in/vineet-agrawal1/" target="_blank" rel="noreferrer">
+              Connect on LinkedIn <ArrowUpRight size={17} />
             </a>
             <div className="contact-links">
               <a href="https://www.linkedin.com/in/vineet-agrawal1/" target="_blank" rel="noreferrer"><LinkedInIcon size={17} /> LinkedIn <ArrowUpRight size={13} /></a>
               <a href="https://github.com/Vineet745" target="_blank" rel="noreferrer"><GitHubIcon size={17} /> GitHub <ArrowUpRight size={13} /></a>
-              <a href="mailto:vineet@example.com"><Mail size={17} /> Email <ArrowUpRight size={13} /></a>
             </div>
-            <p className="contact-placeholder">Replace the sample email with your preferred contact address.</p>
           </div>
           <div className="contact-coordinate">23°15&apos; N&nbsp; 77°24&apos; E</div>
         </section>
       </main>
 
       <footer className="site-footer">
-        <a className="wordmark footer-wordmark" href="#home"><span className="wordmark-mark">v.</span><span>vineet<span className="wordmark-muted">.dev</span></span></a>
+        <a className="wordmark footer-wordmark" href="#home" aria-label="Vineet Agrawal, back to home"><span className="wordmark-mark">VA</span><span>vineet<span className="wordmark-muted">.dev</span></span></a>
         <span>Designed & built with care <span className="footer-heart">♥</span> by Vineet Agrawal</span>
         <a className="back-top" href="#home">Back to top <ArrowUpRight size={14} /></a>
       </footer>
@@ -364,3 +390,5 @@ function App() {
 }
 
 export default App
+
+

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-gold-iota-mh3v9814a7.vercel.app/sitemap.xml

@@ -15,7 +15,7 @@ Building full-stack web and mobile products across frontend, backend, and
 application infrastructure.
 
 TECHNICAL SKILLS
-Frontend: React.js, React Native, TypeScript
+Frontend: React.js, React Native, JavaScript, TypeScript, Next.js
 Backend: Node.js, Express.js, Socket.IO, BullMQ
 Data & Infrastructure: MongoDB, MySQL, Sequelize, Redis, Docker, AWS EC2
 
@@ -24,10 +24,8 @@ Screenista — Web app: https://app.screenista.ai/
 Screenista — Android app: https://play.google.com/store/apps/details?id=com.screenista
 Screenista Plus TV — Android app: https://play.google.com/store/apps/details?id=com.screenistaplustv
 Rankeval — Android app: https://play.google.com/store/apps/details?id=com.rankeval
-DogSocial — Project link and details to be added
 
 CONTACT
 Location: Bhopal, Madhya Pradesh, India
 GitHub: https://github.com/Vineet745
 LinkedIn: https://www.linkedin.com/in/vineet-agrawal1/
-Email: Add your email address

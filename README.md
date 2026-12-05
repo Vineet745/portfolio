@@ -1,16 +1,28 @@
-# React + Vite
+# Vineet Agrawal — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive, single-page portfolio built with React and Vite. It showcases Vineet's web and mobile development experience, selected projects, app store links, and contact profiles.
 
-Currently, two official plugins are available:
+## Development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```sh
+npm install
+npm run dev
+```
 
-## React Compiler
+## Quality checks
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```sh
+npm run lint
+npm run build
+```
 
-## Expanding the ESLint configuration
+The generated site is written to `dist/`. Run `npm run preview` to serve the production build locally.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Public assets
+
+- `public/vineet-agrawal-resume.txt` is linked from the hero section.
+- `public/favicon.svg` and the generated PNG/ICO icons provide the VA brand mark.
+- `public/og-image.png` is used for social sharing previews.
+- `public/robots.txt` and `public/sitemap.xml` expose the public homepage to crawlers.
+
+The canonical URL and social metadata are set in `index.html`; update them if the production domain changes.
