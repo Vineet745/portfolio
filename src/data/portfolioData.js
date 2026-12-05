@@ -16,7 +16,7 @@ export const personalInfo = {
   email: 'vineetagrawal745@gmail.com',
   github: 'https://github.com/Vineet745',
   linkedin: 'https://www.linkedin.com/in/vineet-agrawal1/',
-  resumeUrl: '/vineet-agrawal-resume.txt',
+  resumeUrl: '/Vineet_Agrawal_resume.pdf',
   company: 'Hackerkernel',
   availabilityText: 'Open to impactful full-stack & mobile opportunities',
 }
