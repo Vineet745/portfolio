@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowUpRight, Check, Copy, Mail, MapPin } from 'lucide-react'
+import { ArrowUpRight, Check, Copy, Mail, MapPin, Phone } from 'lucide-react'
 import { personalInfo } from '../data/portfolioData'
 import { useReveal } from '../hooks/useReveal'
 import { GitHubIcon, LinkedInIcon } from './Icons'
@@ -34,7 +34,7 @@ export function Contact() {
                 Let&apos;s build something <span className="accent-text">great together.</span>
               </>
             }
-            description="Open to full-stack, MERN, and React Native opportunities or product collaborations. Reach out directly via email or social links."
+            description="Open to full-stack, MERN, and React Native opportunities or product collaborations. Reach out directly via email, phone, or social links."
           />
 
           <div className="contact-cta-row">
@@ -71,6 +71,19 @@ export function Contact() {
                 </button>
               </div>
             </div>
+
+            <a
+              className="contact-row contact-row-link"
+              href={`tel:${personalInfo.phone.replace(/\s+/g, '')}`}
+            >
+              <span className="contact-row-label">
+                <Phone size={15} aria-hidden="true" /> Phone
+              </span>
+              <span className="contact-row-value">
+                <span>{personalInfo.phone}</span>
+                <ArrowUpRight size={15} aria-hidden="true" />
+              </span>
+            </a>
 
             <a
               className="contact-row contact-row-link"

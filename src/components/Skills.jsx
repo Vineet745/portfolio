@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Code2, Database, Server, Wrench } from 'lucide-react'
+import { Code2, Database, Server, Smartphone, Wrench } from 'lucide-react'
 import { skillCategories } from '../data/portfolioData'
 import { useReveal } from '../hooks/useReveal'
 import { SectionHeading } from './SectionHeading'
@@ -7,6 +7,7 @@ import { SectionHeading } from './SectionHeading'
 const categoryIcons = {
   frontend: Code2,
   backend: Server,
+  mobile: Smartphone,
   database: Database,
   tools: Wrench,
 }
@@ -34,7 +35,7 @@ export function Skills() {
               Tools I use to <span className="accent-text">build &amp; ship.</span>
             </>
           }
-          description="Core technologies across frontend, mobile, backend services, databases, and cloud tooling."
+          description="Core technologies across frontend, cross-platform mobile, backend services, databases, and cloud integrations."
         />
 
         <div className="skill-filter-bar" role="tablist" aria-label="Filter skill categories">

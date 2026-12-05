@@ -326,6 +326,145 @@
   gap: 12px;
 }
 
+.resume-action-group {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+
+.resume-action-group .button-text {
+  background: transparent;
+}
+
+.resume-download-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.resume-download-icon:hover {
+  color: var(--accent);
+  border-color: var(--accent-border);
+  background: var(--surface);
+}
+
+/* Resume Preview Modal */
+.resume-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  padding: 24px;
+  display: grid;
+  place-items: center;
+  background: rgba(20, 22, 25, 0.56);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.resume-modal {
+  width: min(860px, 100%);
+  height: min(88vh, 820px);
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: 0 24px 64px rgba(20, 22, 25, 0.22);
+  overflow: hidden;
+}
+
+.resume-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.resume-modal-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent);
+}
+
+.resume-modal-title h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 650;
+  color: var(--ink);
+}
+
+.resume-modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.resume-modal-btn {
+  min-height: 36px;
+  padding: 0 14px;
+  font-size: 12.5px;
+}
+
+.resume-modal-close {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.resume-modal-close:hover {
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+
+.resume-modal-body {
+  flex: 1;
+  min-height: 0;
+  background: var(--bg-subtle);
+}
+
+.resume-iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.resume-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.resume-modal-footer a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .hero-footer-bar {
   margin-top: 44px;
   padding-top: 24px;
@@ -587,6 +726,19 @@
   margin-top: 42px;
 }
 
+.projects-secondary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.project-status-note {
+  color: var(--subtle);
+  font-size: 12px;
+  font-weight: 500;
+}
+
 .project-card {
   display: flex;
   flex-direction: column;
@@ -841,6 +993,16 @@
   position: relative;
 }
 
+.timeline-item + .timeline-item {
+  margin-top: 38px;
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+}
+
+.timeline-item + .timeline-item .timeline-dot {
+  top: 38px;
+}
+
 .timeline-dot {
   position: absolute;
   left: -33px;
@@ -852,6 +1014,10 @@
   box-shadow: 0 0 0 4px var(--bg);
 }
 
+.timeline-dot-muted {
+  background: var(--subtle);
+}
+
 .timeline-date {
   display: inline-block;
   color: var(--accent);
@@ -859,6 +1025,10 @@
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.06em;
+}
+
+.timeline-date-muted {
+  color: var(--muted);
 }
 
 .timeline-content h3 {
@@ -1206,6 +1376,7 @@
 
   .skills-grid,
   .projects-grid,
+  .projects-secondary-grid,
   .apps-row {
     grid-template-columns: 1fr;
   }
@@ -1213,6 +1384,23 @@
   .contact-row {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .resume-modal-backdrop {
+    padding: 12px;
+  }
+
+  .resume-modal {
+    height: 90vh;
+  }
+
+  .resume-modal-header {
+    flex-wrap: wrap;
+  }
+
+  .resume-modal-actions {
+    width: 100%;
+    justify-content: flex-end;
   }
 
   .footer-bottom {

@@ -1,8 +1,12 @@
-import { ArrowDown, ArrowRight, ArrowUpRight, Mail, MapPin } from 'lucide-react'
+import { useState } from 'react'
+import { ArrowRight, ArrowUpRight, Download, FileText, Mail, MapPin } from 'lucide-react'
 import { personalInfo } from '../data/portfolioData'
 import { GitHubIcon, LinkedInIcon } from './Icons'
+import { ResumeModal } from './ResumeModal'
 
 export function Hero() {
+  const [resumeOpen, setResumeOpen] = useState(false)
+
   return (
     <section className="hero-section" id="home">
       <div className="hero-inner">
@@ -34,9 +38,24 @@ export function Hero() {
           <a className="button button-secondary" href="#contact">
             Let&apos;s Connect <ArrowUpRight size={16} />
           </a>
-          <a className="button button-text" href={personalInfo.resumeUrl} download>
-            <ArrowDown size={15} /> Resume
-          </a>
+          <div className="resume-action-group">
+            <button
+              type="button"
+              className="button button-text"
+              onClick={() => setResumeOpen(true)}
+            >
+              <FileText size={15} /> View Resume
+            </button>
+            <a
+              className="resume-download-icon"
+              href={personalInfo.resumeUrl}
+              download={personalInfo.resumeFileName}
+              aria-label="Download Resume PDF"
+              title="Download Resume PDF"
+            >
+              <Download size={15} />
+            </a>
+          </div>
         </div>
 
         <div className="hero-footer-bar">
@@ -71,6 +90,8 @@ export function Hero() {
           </span>
         </div>
       </div>
+
+      <ResumeModal open={resumeOpen} onClose={() => setResumeOpen(false)} />
     </section>
   )
 }

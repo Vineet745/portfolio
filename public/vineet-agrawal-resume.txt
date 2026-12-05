@@ -1,31 +1,42 @@
 VINEET AGRAWAL
-MERN Stack Developer | React Native Developer
-Bhopal, Madhya Pradesh, India
+Full Stack Developer | MERN Stack | React Native Developer
+Phone: +91 9584735927
+Email: vineetagrawal745@gmail.com
+LinkedIn: https://www.linkedin.com/in/vineet-agrawal1/
+GitHub: https://github.com/Vineet745
+Location: Bhopal, Madhya Pradesh, India
 
-PROFILE
-Software developer with 3 years and 9 months of experience building web and
-mobile applications. Currently working at Hackerkernel, contributing across
-frontend, backend, and product delivery.
+PROFESSIONAL SUMMARY
+MERN Stack Developer with 3.5 years of experience building scalable web and
+cross-platform mobile applications using MongoDB, Express.js, React.js,
+Node.js, Next.js, and React Native. Published multiple production applications
+on the Google Play Store and Apple App Store, managing the complete mobile
+app lifecycle from development and testing to release.
+
+SKILLS
+Frontend: React.js, Next.js, React Native, JavaScript (ES6+), HTML5, CSS3, Redux Toolkit, RTK Query, TanStack Query
+Backend: Node.js, Express.js, RESTful APIs, Socket.io, WebSockets, Authentication, Python (basic)
+Databases: MongoDB, MySQL
+Mobile Development: React Native, Android Studio, Push Notifications, Deep Linking, Play Store & App Store Deployment
+Cloud & Services: Firebase, Google Maps API, Spotify API, Google Ads
+Tools: Git, GitHub, VS Code, Postman
 
 EXPERIENCE
-MERN Stack & React Native Developer
-Hackerkernel | Bhopal, Madhya Pradesh
-3 years, 9 months
-Building full-stack web and mobile products across frontend, backend, and
-application infrastructure.
-
-TECHNICAL SKILLS
-Frontend: React.js, React Native, JavaScript, TypeScript, Next.js
-Backend: Node.js, Express.js, Socket.IO, BullMQ
-Data & Infrastructure: MongoDB, MySQL, Sequelize, Redis, Docker, AWS EC2
+Frontend Developer | Hacker Kernel | Bhopal, MP | July 2023 - Present
+- Developed a real-time chat system using WebSockets, enabling live messaging, event creation, and post interactions.
+- Implemented push notifications and deep linking, improving in-app navigation and user retention.
+- Integrated Google Ads and subscription-based payment models.
+- Collaborated with QA to establish structured testing processes, reducing recurring bugs and improving release quality.
+- Published multiple React Native applications on the Google Play Store and Apple App Store.
+- Built reusable components and managed application state with Redux Toolkit and RTK Query.
+- Integrated RESTful APIs built with Node.js and Express.js backed by MongoDB and MySQL.
 
 PROJECTS
-Screenista — Web app: https://app.screenista.ai/
-Screenista — Android app: https://play.google.com/store/apps/details?id=com.screenista
-Screenista Plus TV — Android app: https://play.google.com/store/apps/details?id=com.screenistaplustv
-Rankeval — Android app: https://play.google.com/store/apps/details?id=com.rankeval
+- RankEval [React JS, React Native, Node Js]: https://play.google.com/store/apps/details?id=com.rankeval
+- Screenista [React Native, React, Node Js, Next js]: https://app.screenista.ai/ | https://play.google.com/store/apps/details?id=com.screenista
+- Screenista Plus TV [Android TV]: https://play.google.com/store/apps/details?id=com.screenistaplustv
+- ShowAlert [React Native, Node Js]
+- DogSocial [React Native, Node Js]
 
-CONTACT
-Location: Bhopal, Madhya Pradesh, India
-GitHub: https://github.com/Vineet745
-LinkedIn: https://www.linkedin.com/in/vineet-agrawal1/
+EDUCATION
+Motilal Vigyan Mahavidyalaya (BU) — Bachelor of Science in Computer Science (July 2016 - Aug 2019), Bhopal, MP

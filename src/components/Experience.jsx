@@ -1,5 +1,5 @@
-import { MapPin } from 'lucide-react'
-import { experiences } from '../data/portfolioData'
+import { GraduationCap, MapPin } from 'lucide-react'
+import { education, experiences } from '../data/portfolioData'
 import { useReveal } from '../hooks/useReveal'
 import { SectionHeading } from './SectionHeading'
 
@@ -14,7 +14,7 @@ export function Experience() {
     >
       <div className="experience-intro">
         <SectionHeading
-          eyebrow="Experience"
+          eyebrow="Experience & Education"
           title={
             <>
               Growing with <span className="accent-text">every build.</span>
@@ -22,8 +22,8 @@ export function Experience() {
           }
         />
         <p>
-          3.5+ years of consistent product engineering across frontend interfaces, mobile apps, and
-          backend infrastructure.
+          3.5+ years of building and releasing full-stack web and React Native applications, backed
+          by a Bachelor&apos;s degree in Computer Science.
         </p>
       </div>
 
@@ -69,6 +69,23 @@ export function Experience() {
                 {exp.technologies.map((tech) => (
                   <span key={tech}>{tech}</span>
                 ))}
+              </div>
+            </div>
+          </article>
+        ))}
+
+        {education.map((edu) => (
+          <article className="timeline-item timeline-education" key={edu.institution}>
+            <span className="timeline-dot timeline-dot-muted" aria-hidden="true" />
+
+            <div className="timeline-content">
+              <span className="timeline-date timeline-date-muted">{edu.period}</span>
+              <h3>{edu.degree}</h3>
+              <div className="timeline-company">
+                <GraduationCap size={15} aria-hidden="true" />
+                <strong>{edu.institution}</strong>
+                <span>·</span>
+                <span className="timeline-loc">{edu.location}</span>
               </div>
             </div>
           </article>
